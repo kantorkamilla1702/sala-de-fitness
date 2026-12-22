@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> Sala mea de fitness </title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+    .navbar-roz {
+        background-color: #f4afcf;
+    }
+ #carouselFitness {
+    width: 100%;
+    max-width: 100%;
+}   
+ .carousel-item img {
+   width: 100%;
+   height: 400px;
+    object-fit: contain;
+}
+ .carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    background-size: 60%;
+} 
+ footer {
+    background-color: #f4afcf;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+</style>   
+    </head>
+    <body>
+        
+        <header>
+        <nav class="navbar navbar-expand-lg  navbar-roz">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            Kim K Powergym
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#meniulMeu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="meniulMeu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#despre">Despre noi</a>
+                </li>
+<li class="nav-item">
+    <a class="nav-link" href="#abonamente">Abonamente</a>
+</li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#program">Program</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+
+    
+</nav>    
+    <h1>Kim K Powergym</h1>
+    <p>Construiește-ți cea mai bună versiune!</p>
+</header>
+
+<main>
+<div id="caruselFitness" class="carousel slide" data-bs-ride="carousel">
+ 
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="images/slide1.jpg" class="d-block w-100" alt="Antrenament fitness">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/slide2.jpg" class="d-block w-100" alt="Exerciții la sală">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/slide3.jpg" class="d-block w-100" alt="Antrenament pentru abdomen">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/slide4.jpg" class="d-block w-100" alt="Exerciții de fitness">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/slide5.jpg" class="d-block w-100" alt="Antrenament sportiv">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#caruselFitness" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#caruselFitness" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>    
+    
+<section id="abonamente" class="container my-5">
+
+    <h2 class="text-center mb-4">Abonamentele noastre</h2>
+
+    <div class="row g-4">
+<div class="col-md-4">
+    <div class="card h-100">
+
+        <img src="images/slide2.jpg"
+             class="card-img-top"
+             alt="Antrenament la sala de fitness">
+
+        <div class="card-body">
+            <h5 class="card-title">Abonament lunar</h5>
+
+            <p class="card-text">
+                Acces la sala de fitness timp de o lună.
+            </p>
+
+            <h4>150 lei</h4>
+
+            <span class="badge bg-success">Disponibil</span>
+        </div>
+
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="card h-100">
+
+        <img src="images/slide3.jpg"
+             class="card-img-top"
+             alt="Antrenament pentru abdomen">
+
+        <div class="card-body">
+            <h5 class="card-title">Abonament săptămânal</h5>
+
+            <p class="card-text">
+                Acces la toate echipamentele timp de o săptămână.
+            </p>
+
+            <h4>50 lei</h4>
+
+            <span class="badge bg-warning text-dark">Ofertă specială</span>
+        </div>
+
+    </div>
+</div>
+    <div class="col-md-4">
+    <div class="card h-100">
+
+        <img src="images/slide4.jpg"
+             class="card-img-top"
+             alt="Antrenament pentru abdomen">
+
+        <div class="card-body">
+            <h5 class="card-title">Abonament anual</h5>
+
+            <p class="card-text">
+                Acces la toate echipamentele timp de un an.
+            </p>
+
+            <h4>500 lei</h4>
+
+            <span class="badge bg-warning text-dark">Cel mai avantajos.</span>
+        </div>
+
+    </div>
+</div>
+</div>
+
+</section>
+<section id="despre" class="container my-5">
+ <div class="row align-items-center g-4">
+
+    <div class="col-md-7">
+        <h2>Despre noi</h2>
+
+        <p>
+            Bine ai venit la Kim K Powergym!
+            Te ajutăm să îți atingi obiectivele
+            prin antrenamente și îndrumare.
+        </p>
+
+        <p>
+            La sala noastră găsești echipamente moderne
+            și un mediu prietenos pentru antrenamente.
+        </p>
+    </div>
+
+    <div class="col-md-5">
+        <div class="bg-light p-4 rounded">
+            <h3>De ce să ne alegi?</h3>
+
+            <p>✓ Echipamente moderne</p>
+            <p>✓ Atmosferă prietenoasă</p>
+            <p>✓ Programe pentru toate nivelurile</p>
+        </div>
+    </div>
+
+</div>       
+    </section>    
+    <section id="program" class="container my-5">
+    <h2>Program de lucru</h2>
+    <p>Sala este deschisă de luni până vineri,între orele 07:00 și 22:00.</p>
+    </section>
+
+    
+    <section id="contact" class="container my-5">
+      <div class="row g-4">
+
+    <div class="col-md-6">
+        <h2>Contact</h2>
+
+        <p>Ne poți contacta pentru informații și înscrieri.</p>
+
+        <p><strong>Adresă:</strong> Zalău Strd.Gheorghe Doja 153</p>
+        <p><strong>Telefon:</strong> 0768 452 678</p>
+        <p><strong>Email:</strong> kimkpowergym1@gmail.com</p>
+    </div>
+
+    <div class="col-md-6">
+        <div class="bg-light p-4 rounded">
+            <h3>Te așteptăm la antrenament!</h3>
+            <p>Vino să descoperi sala Kim K Powergym și să începi să lucrezi la obiectivele tale!</p>
+            <p class="mt-3">
+    Urmărește-ne:
+
+<a href="https://www.instagram.com/" target="_blank" rel="noopener">
+    <i class="bi bi-instagram"></i>
+</a>
+
+<a href="https://www.facebook.com/" target="_blank" rel="noopener">
+    <i class="bi bi-facebook"></i>
+</a>
+    
+</p>
+        </div>
+    </div>
+
+</div>  
+    </section>
+    
+   
+
+        
+</main>
+
+<footer>
+    <p> 2026 Kim K Powergym. Toate drepturile rezervate.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    </body>
+</html>
